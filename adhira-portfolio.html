@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adhira | Data Science Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    /* Change the colours here and the whole page updates */
+    :root {
+      --bg: #eef2f6;
+      --text: #172033;
+      --accent: #2447b8;
+      --line: #c3cddb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        color-scheme: dark;
+        --bg: #121826;
+        --text: #e6ebf3;
+        --accent: #8ea8ff;
+        --line: #303b52;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font: 18px/1.6 "Source Sans 3", sans-serif;
+    }
+    .wrap { max-width: 900px; margin: auto; padding: 0 24px; }
+    nav { display: flex; flex-wrap: wrap; gap: 24px; justify-content: flex-end; padding: 20px 0; }
+    a { color: var(--accent); font-weight: 600; }
+    h1, h2, h3 { font-family: "Bricolage Grotesque", sans-serif; line-height: 1.15; }
+    header { padding: 56px 0 72px; display: flex; flex-wrap: wrap-reverse; gap: 32px; align-items: center; justify-content: space-between; }
+    .photo { width: 220px; height: 220px; object-fit: cover; border-radius: 50%; border: 6px solid var(--accent); }
+    .buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+    .btn { padding: 10px 22px; border: 2px solid var(--accent); border-radius: 6px; text-decoration: none; }
+    .btn.main { background: var(--accent); color: var(--bg); }
+    .tags { display: flex; flex-wrap: wrap; gap: 10px; }
+    .tags li { border: 1px solid var(--accent); border-radius: 20px; padding: 4px 14px; }
+    h1 { font-size: clamp(4rem, 17vw, 10rem); font-weight: 800; color: var(--accent); }
+    header p { font-size: 1.35rem; max-width: 34ch; }
+
+    /* Each section: heading on the left, content on the right */
+    section {
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      gap: 24px;
+      padding: 40px 0;
+      border-top: 1px solid var(--line);
+    }
+    h3 { margin-bottom: 4px; }
+    .item + .item { margin-top: 24px; }
+    ul { list-style: none; }
+    footer { padding: 24px 0; border-top: 1px solid var(--line); }
+
+    /* Phones: stack everything in one column */
+    @media (max-width: 640px) {
+      section { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <header>
+      <div>
+        <h1>Adhira</h1>
+        <p>Data science student who likes turning messy data into something people can use.</p>
+        <div class="buttons">
+          <a class="btn main" href="resume.pdf" download>Download my resume</a>
+          <a class="btn" href="#projects">See my projects</a>
+        </div>
+      </div>
+      <!-- Put your photo, named profile.jpg, in the same folder -->
+      <img class="photo" src="profile.jpg" alt="Photo of Adhira" onerror="this.style.display='none'">
+    </header>
+
+    <section id="about">
+      <h2>About me</h2>
+      <p>I’m a 4th year Integrated M.Sc. Data Science student at Amrita Vishwa Vidyapeetham, Coimbatore. I enjoy learning by building, from machine learning ideas to simple web pages.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="tags">
+        <li>Machine learning</li>
+        <li>Deep learning</li>
+        <li>Probabilistic graphical models</li>
+        <li>Big data analytics</li>
+        <li>Data security</li>
+        <li>HTML, CSS and JavaScript</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div>
+        <div class="item">
+          <h3>MatchMark</h3>
+          <p>A browser-based tool that compares a resume with a job description using cosine similarity and keyword matching. Built with HTML, CSS and JavaScript.</p>
+          <!-- Add your link: <a href="YOUR-LINK">View project</a> -->
+        </div>
+        <!-- Copy a whole "item" block to add another project -->
+      </div>
+    </section>
+
+    <!-- Certificates: delete these two comment marks and fill in your own
+    <section>
+      <h2>Certifications</h2>
+      <div class="item">
+        <h3>Certificate name</h3>
+        <p>Issued by, month and year. <a href="CERTIFICATE-LINK">View certificate</a></p>
+      </div>
+    </section>
+    -->
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <ul>
+        <li>Email: <a href="mailto:adhiraa5725@gmail.com">adhiraa5725@gmail.com</a></li>
+        <li>GitHub: <a href="https://github.com/Adhira-Anand">Adhira-Anand</a></li>
+      </ul>
+    </section>
+
+    <footer>© 2026 Adhira</footer>
+
+  </div>
+</body>
+</html>
